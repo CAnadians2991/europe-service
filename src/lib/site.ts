@@ -33,7 +33,7 @@ export const SITE = {
   addressRu: 'Украина, г. Киев, ул. Сечевых Стрельцов, 77, офис 612',
   offices: [
     { city: 'Київ', cityRu: 'Киев', address: 'вул. Січових Стрільців, 77, офіс 612', addressRu: 'ул. Сечевых Стрельцов, 77, офис 612', phone: '+380733331378', phoneDisplay: '+38 (073) 333 13 78', main: true, map: 'https://www.google.com/maps/dir//50.456727,30.4884947/@50.456727,30.488495,16z' },
-    { city: 'Львів', cityRu: 'Львов', address: '', addressRu: '', phone: '+380677832943', phoneDisplay: '+38 (067) 783 29 43' },
+    { city: 'Луцьк', cityRu: 'Луцк', address: '', addressRu: '', phone: '+380677832943', phoneDisplay: '+38 (067) 783 29 43' },
     { city: 'Рівне', cityRu: 'Ровно', address: 'вул. Грушевського, 32', addressRu: 'ул. Грушевского, 32', phone: '+380733338394', phoneDisplay: '+38 (073) 333 83 94' },
     { city: 'Житомир', cityRu: 'Житомир', address: 'Майдан Згоди, 6', addressRu: 'Майдан Согласия, 6', phone: '+380733334397', phoneDisplay: '+38 (073) 333 43 97' },
     { city: 'Одеса', cityRu: 'Одесса', address: 'вул. Успенська, 39/1', addressRu: 'ул. Успенская, 39/1', phone: '+380971467006', phoneDisplay: '+38 (097) 146 70 06' },

@@ -186,7 +186,7 @@ export function Footer({ lang = 'uk', counts }: { lang?: 'uk' | 'ru'; counts: Pa
             <li className="pt-2 text-[14px] leading-relaxed text-white/70">
               {uk ? SITE.address.full : SITE.addressRu}
               <br />
-              {uk ? 'Також: Львів, Рівне, Житомир, Одеса' : 'Также: Львов, Ровно, Житомир, Одесса'}
+              {uk ? 'Також: Луцьк, Рівне, Житомир, Одеса' : 'Также: Луцк, Ровно, Житомир, Одесса'}
             </li>
           </ul>
         </div>

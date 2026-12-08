@@ -195,9 +195,9 @@
     "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.1607938847887!2d30.486306015359215!3d50.45673039479405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce634667090b%3A0x674623385ad1756a!2z0YPQuy4g0KHQtdGH0LXQstGL0YUg0KHRgtGA0LXQu9GM0YbQvtCyLCA3Nywg0JrQuNC10LIsINCj0LrRgNCw0LjQvdCwLCAwMjAwMA!5e0!3m2!1sru!2sus!4v1574095196892!5m2!1sru!2sus"
    },
    {
-    "city": "Львів",
-    "cityKey": "Львів",
-    "heading": "Контакти офісу у м. Львів",
+    "city": "Луцьк",
+    "cityKey": "Луцьк",
+    "heading": "Контакти офісу у м. Луцьк",
     "main": false,
     "address": null,
     "phones": [
@@ -453,9 +453,9 @@
     "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.1607938847887!2d30.486306015359215!3d50.45673039479405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce634667090b%3A0x674623385ad1756a!2z0YPQuy4g0KHQtdGH0LXQstGL0YUg0KHRgtGA0LXQu9GM0YbQvtCyLCA3Nywg0JrQuNC10LIsINCj0LrRgNCw0LjQvdCwLCAwMjAwMA!5e0!3m2!1sru!2sus!4v1574095196892!5m2!1sru!2sus"
    },
    {
-    "city": "Львов",
-    "cityKey": "Львів",
-    "heading": "Контакты офиса в г. Львов",
+    "city": "Луцк",
+    "cityKey": "Луцьк",
+    "heading": "Контакты офиса в г. Луцк",
     "main": false,
     "address": null,
     "phones": [
