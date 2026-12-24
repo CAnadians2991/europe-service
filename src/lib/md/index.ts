@@ -7,6 +7,7 @@ import { getVisaPage } from '@/lib/visa'
 import { COUNTRIES, COUNTRY, SITE } from '@/lib/site'
 import { ruTwin } from '@/lib/alt-routes'
 import { PARTNER_PATHS } from '@/lib/partners'
+import { FW, FW_PATHS } from '@/lib/foreign-workers'
 import { salaryMain } from '@/lib/format'
 import { forLang, getAllVacancies, getClosedVacancyPaths, getVacancyByPath, VACANCIES_TAG } from '@/lib/vacancies'
 import { ensureCountries } from '@/lib/countries'
@@ -40,6 +41,8 @@ const HTML_PAGES: Record<string, { lang: MdLang; title: string; topic: string; p
   [PARTNER_PATHS.ru]: { lang: 'ru', title: 'Сотрудничество с Europe Service для работодателей, агентств и рекрутеров', topic: 'partners', purpose: 'условия сотрудничества, объёмы, как начать' },
   [PARTNER_PATHS.en]: { lang: 'en', title: 'Partner with Europe Service: employers, labour agencies, recruiters', topic: 'partners', purpose: 'cooperation terms, volumes, how to start' },
   [PARTNER_PATHS.pl]: { lang: 'pl', title: 'Współpraca z Europe Service dla pracodawców, agencji i rekruterów', topic: 'partners', purpose: 'warunki współpracy, skala, jak zacząć' },
+  [FW_PATHS.uk]: { lang: 'uk', title: FW.uk.h1, topic: 'partners', purpose: 'працівники з Індії через партнера Asia Work: етапи, строки, вартість, як почати' },
+  [FW_PATHS.ru]: { lang: 'ru', title: FW.ru.h1, topic: 'partners', purpose: 'работники из Индии через партнёра Asia Work: этапы, сроки, стоимость, как начать' },
 }
 
 const TOPICS: Record<string, (lang: MdLang) => { title: string; about: string }> = {

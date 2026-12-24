@@ -7,6 +7,7 @@ import { QUIZZES } from '@/lib/quizzes'
 import { VISA_PAGES } from '@/lib/visa'
 import { ruTwin, ukTwin } from '@/lib/alt-routes'
 import { PARTNER_PATHS, partnerAlternates } from '@/lib/partners'
+import { FW_PATHS } from '@/lib/foreign-workers'
 
 /**
  * Every canonical, indexable page with its lastmod / changefreq / priority / hreflang set — the source of /sitemap.xml
@@ -82,6 +83,9 @@ export async function sitemapEntries(): Promise<MetadataRoute.Sitemap> {
     seen.add(p)
     out.push({ url: u(p), lastModified: new Date('2026-10-07'), changeFrequency: 'monthly', priority: p === '/spivpratsya' ? 0.6 : 0.5, alternates: { languages: partnerLangs } })
   }
+  // «Іноземні працівники» for employers in Ukraine (footer → this page → Asia Work), UA + RU twins
+  push(FW_PATHS.uk, { lastModified: new Date('2026-12-24'), changeFrequency: 'monthly', priority: 0.5 })
+  push(FW_PATHS.ru, { lastModified: new Date('2026-12-24'), changeFrequency: 'monthly', priority: 0.4 }, 'ru')
   for (const a of ARTICLES) {
     push(a.path, { lastModified: a.dateModified ? new Date(a.dateModified) : a.datePublished ? new Date(a.datePublished) : a.date ? new Date(a.date) : now, changeFrequency: 'yearly', priority: 0.5 }, a.lang)
   }

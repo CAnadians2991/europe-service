@@ -6,6 +6,7 @@ import { LicenseStamp } from '@/components/trust/LicenseStamp'
 import type { CountryCode } from '@/lib/types'
 import { localHref } from '@/lib/alt-routes'
 import { HOME } from '@/lib/content'
+import { FW_PATHS, awUrl } from '@/lib/foreign-workers'
 
 export function Footer({ lang = 'uk', counts }: { lang?: 'uk' | 'ru'; counts: Partial<Record<CountryCode, number>> }) {
   const uk = lang === 'uk'
@@ -197,10 +198,13 @@ export function Footer({ lang = 'uk', counts }: { lang?: 'uk' | 'ru'; counts: Pa
           <p>
             © {SITE.name} 2018–{year}
           </p>
-          {/* the group's site for employers (owner 24.12.2026) — a plain followed link with the brand as its text */}
+          {/* employers in Ukraine (owner 24.12.2026): the line → our page about foreign workers; the brand → the group's site Asia Work, followed */}
           <p>
-            {uk ? 'Роботодавцям в Україні — іноземні працівники під ключ: ' : 'Работодателям в Украине — иностранные работники под ключ: '}
-            <a href="https://asiawork.com.ua/" className="inline-flex min-h-11 items-center hover:text-white">
+            <HoverLink href={uk ? FW_PATHS.uk : FW_PATHS.ru} className="inline-flex min-h-11 items-center hover:text-white">
+              {uk ? 'Роботодавцям в Україні — іноземні працівники під ключ' : 'Работодателям в Украине — иностранные работники под ключ'}
+            </HoverLink>
+            {': '}
+            <a href={awUrl('/', lang)} className="inline-flex min-h-11 items-center hover:text-white">
               Asia Work
             </a>
           </p>
