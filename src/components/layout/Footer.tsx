@@ -197,6 +197,13 @@ export function Footer({ lang = 'uk', counts }: { lang?: 'uk' | 'ru'; counts: Pa
           <p>
             © {SITE.name} 2018–{year}
           </p>
+          {/* the group's site for employers (owner 24.12.2026) — a plain followed link with the brand as its text */}
+          <p>
+            {uk ? 'Роботодавцям в Україні — іноземні працівники під ключ: ' : 'Работодателям в Украине — иностранные работники под ключ: '}
+            <a href="https://asiawork.com.ua/" className="inline-flex min-h-11 items-center hover:text-white">
+              Asia Work
+            </a>
+          </p>
           <p className="flex flex-wrap items-center gap-x-5">
             <HoverLink href={uk ? '/privacy' : '/ru/privacy'} className="inline-flex min-h-11 items-center hover:text-white">
               {uk ? 'Політика конфіденційності' : 'Политика конфиденциальности'}
